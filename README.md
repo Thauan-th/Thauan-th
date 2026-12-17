@@ -2,7 +2,7 @@
 
 **Rails engineer who builds systems that can't go down — and ships AI features to production on AWS.**
 
-Senior Software Engineer @ Beep Saúde (healthtech). Previously Tech Lead on fiscal & financial systems.
+Software Engineer @ Beep Saúde (healthtech). Previously Tech Lead on fiscal & financial systems.
 
 **Selected results**
 - Cut a critical endpoint from **3.5s to 180ms** (N+1 removal + layered Redis cache)
